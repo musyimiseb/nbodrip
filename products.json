@@ -1,0 +1,72 @@
+{
+  "whatsapp": "254705976736",
+  "freeShippingOver": 4800,
+  "shippingFee": 300,
+  "sizes": ["7", "7 ⅛", "7 ¼", "7 ⅜", "7 ½", "7 ⅝", "7 ¾", "7 ⅞", "8"],
+  "products": [
+    {
+      "id": 1, "name": "NY RED 59FIFTY", "category": "new-era", "price": 1200,
+      "c1": "#43434f", "c2": "#16161b", "tags": ["best"],
+      "images": ["img/ny red.jpg"]
+    },
+    {
+      "id": 2, "name": "SKY BLUE LA", "category": "new-era", "price": 1200,
+      "c1": "#f2ecdf", "c2": "#c9bfa9", "tags": ["new"],
+      "images": ["img/New Era Sky Blue 59fifty Cap.jpg"]
+    },
+    {
+      "id": 3, "name": "LA BLUE", "category": "new-era", "price": 1200,
+      "c1": "#d8ff3e", "c2": "#8fae12", "tags": ["new", "best"],
+      "images": ["img/LA blue.jpg"]
+    },
+    {
+      "id": 4, "name": "NY BLACK", "category": "new-era", "price": 3800,
+      "c1": "#2f8fa0", "c2": "#123c46", "tags": [],
+      "images": ["img/ny black.jpg"]
+    },
+    {
+      "id": 5, "name": "GREY NY", "category": "new-era", "price": 1200, "was": 1500,
+      "c1": "#ff6a3d", "c2": "#a82c15", "tags": ["sale"],
+      "images": ["img/ny grey.jpg"]
+    },
+    {
+      "id": 6, "name": "LAVENDER 59FIFTY", "category": "new-era", "price": 3600,
+      "c1": "#bda9f7", "c2": "#6247c4", "tags": [],
+      "images": ["images/lavender.jpg"]
+    },
+    {
+      "id": 7, "name": "SANDSTONE", "category": "new-era", "price": 3600,
+      "c1": "#e0c69c", "c2": "#a2804f", "tags": [],
+      "images": ["images/sandstone.jpg"]
+    },
+    {
+      "id": 8, "name": "STATIC", "category": "new-era", "price": 4400,
+      "c1": "#a3adbb", "c2": "#454d59", "tags": ["best"],
+      "images": ["images/static.jpg"]
+    },
+    {
+      "id": 9, "name": "NBO HEAVY TEE", "category": "clothes", "price": 2200,
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "c1": "#2a2a2f", "c2": "#0f0f12", "tags": ["new"],
+      "images": ["img/nbo-tee-black.jpg", "img/nbo-tee-black-back.jpg"]
+    },
+    {
+      "id": 10, "name": "STREET HOODIE", "category": "clothes", "price": 3800,
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "c1": "#bdb3a3", "c2": "#6b6152", "tags": [],
+      "images": ["img/nbo-hoodie-cream.jpg"]
+    },
+    {
+      "id": 11, "name": "AIR NBO 1", "category": "shoes", "price": 5500,
+      "sizes": ["40", "41", "42", "43", "44", "45"],
+      "c1": "#e5e1d8", "c2": "#a8a091", "tags": ["new", "best"],
+      "images": ["img/air-nbo-1-white.jpg", "img/air-nbo-1-side.jpg", "img/air-nbo-1-sole.jpg"]
+    },
+    {
+      "id": 12, "name": "COURT LOW", "category": "shoes", "price": 4800,
+      "sizes": ["40", "41", "42", "43", "44", "45"],
+      "c1": "#2a2a2f", "c2": "#0f0f12", "tags": [],
+      "images": ["img/court-low-black.jpg"]
+    }
+  ]
+}
