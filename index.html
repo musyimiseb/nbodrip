@@ -4,16 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0b">
-<title>NBO DRIP — Nairobi Streetwear · Caps · Clothes · Shoes</title>
+<title>nbodappers — Nairobi Streetwear · Caps · Clothes · Shoes</title>
 <meta name="description" content="Fitted caps, heavyweight tees and clean kicks. Built for the city. Small drops from Nairobi. Free shipping over KSh 4,800.">
-<link rel="icon" href="img/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="icon" href="img/logonewera.png" type="image/png" sizes="any">
+<link rel="apple-touch-icon" href="img/nbodappers.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  /* ---------- TYPOGRAPHY ---------- */
   --serif:'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --display:'Anton', 'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif;
   --mono:'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
@@ -58,7 +57,6 @@ body::after{
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* ANNOUNCE */
 .announce{
   background:var(--surface);border-bottom:1px solid var(--line);
   overflow:hidden;
@@ -72,7 +70,6 @@ body::after{
 .announce-track b{color:var(--text);font-weight:500}
 @keyframes marquee{to{transform:translateX(-50%)}}
 
-/* HEADER */
 .header{
   position:sticky;top:0;z-index:50;
   background:rgba(10,10,11,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
@@ -121,7 +118,6 @@ body::after{
 
 section{position:relative;z-index:2}
 
-/* HERO */
 .hero{
   position:relative;
   min-height:65svh;
@@ -191,7 +187,6 @@ section{position:relative;z-index:2}
 .btn-block{width:100%}
 .hero-actions{display:flex;gap:.65rem;flex-wrap:wrap}
 
-/* CATEGORIES */
 .categories{
   max-width:var(--max);margin:0 auto;
   padding:1.5rem 1.25rem 1rem;
@@ -239,7 +234,6 @@ section{position:relative;z-index:2}
   .cat-arrow{align-self:flex-end}
 }
 
-/* SHOP */
 .shop{padding:.75rem 1.25rem 3rem;max-width:var(--max);margin:0 auto}
 @media(min-width:900px){.shop{padding:1rem 2rem 5rem}}
 .filters{
@@ -269,7 +263,6 @@ section{position:relative;z-index:2}
 .load-state.err{color:var(--accent-2)}
 .load-state code{background:rgba(255,255,255,.08);padding:.15rem .4rem;border-radius:4px;font-size:.78rem}
 
-/* CARD */
 .card{
   background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
   padding:.55rem;position:relative;overflow:hidden;
@@ -365,7 +358,6 @@ section{position:relative;z-index:2}
 .modal-media .product-img{padding:20px;filter:drop-shadow(0 20px 35px rgba(0,0,0,.5))}
 .has-img > .cap{display:none}
 
-/* STORY */
 .story{
   border-top:1px solid var(--line);
   padding:3.5rem 1.25rem;max-width:var(--max);margin:0 auto;
@@ -394,7 +386,6 @@ section{position:relative;z-index:2}
   letter-spacing:.1em;text-transform:uppercase;display:block;margin-top:.4rem;
 }
 
-/* FOOTER */
 .footer{
   position:relative;border-top:1px solid var(--line);
   padding:3.5rem 1.25rem 1.75rem;
@@ -455,7 +446,6 @@ section{position:relative;z-index:2}
   .footer-bottom{flex-direction:column;justify-content:center;text-align:center}
 }
 
-/* CART */
 .overlay{
   position:fixed;inset:0;background:rgba(0,0,0,.7);
   backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
@@ -541,7 +531,6 @@ section{position:relative;z-index:2}
   text-transform:uppercase;
 }
 
-/* MODAL */
 .modal-overlay{
   position:fixed;inset:0;background:rgba(5,5,6,.85);
   backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
@@ -648,7 +637,6 @@ section{position:relative;z-index:2}
   text-align:center;margin-top:.6rem;letter-spacing:.08em;text-transform:uppercase;
 }
 
-/* TOASTS */
 .toasts{
   position:fixed;left:50%;transform:translateX(-50%);
   bottom:calc(1.2rem + env(safe-area-inset-bottom));z-index:300;
@@ -686,9 +674,9 @@ section{position:relative;z-index:2}
 
 <header class="header">
   <div class="header-inner">
-    <a class="brand" href="#top" aria-label="NBO DRIP home">
+    <a class="brand" href="#top" aria-label="nbodappers home">
       <img src="img/logonewera.png" alt="" onerror="this.style.display='none'">
-      <span class="brand-text">NBO DRIP<small>NAIROBI · 254</small></span>
+      <span class="brand-text">nbodappers<small>NAIROBI · 254</small></span>
     </a>
     <nav class="nav">
       <a href="#shop" data-nav-cat="new-era">New Era</a>
@@ -713,7 +701,7 @@ section{position:relative;z-index:2}
       <img src="img/hero.jpg" alt="" loading="eager" decoding="async" onerror="this.style.display='none'">
     </div>
     <div class="hero-inner">
-      <div class="hero-eyebrow">NBO DRIP — Nairobi · 254</div>
+      <div class="hero-eyebrow">nbodappers — Nairobi · 254</div>
       <h1 class="hero-title">
         Drip from<br><em>Nairobi.</em>
       </h1>
@@ -776,7 +764,7 @@ section{position:relative;z-index:2}
       <h2>Made for<br>the <em>city.</em></h2>
     </div>
     <div class="story-copy reveal">
-      <p>NBO DRIP started as a hunt — for the right cap, the right weight, the right fit. When we couldn't find it on the shelves, we built our own lineup.</p>
+      <p>nbodappers started as a hunt — for the right cap, the right weight, the right fit. When we couldn't find it on the shelves, we built our own lineup.</p>
       <p>Caps and tees arrive in small runs. Kicks are hand-picked, sized, and QC'd before they leave the plug. Every piece is chosen, not dumped. When it's gone, it's gone.</p>
       <div class="stats">
         <div class="stat"><b>2k+</b><small>Pieces shipped</small></div>
@@ -793,19 +781,19 @@ section{position:relative;z-index:2}
     <div class="footer-top">
 
       <div class="footer-brand">
-        <a class="brand" href="#top" aria-label="NBO DRIP home">
+        <a class="brand" href="#top" aria-label="nbodappers home">
           <img src="img/logonewera.png" alt="" onerror="this.style.display='none'">
-          <span class="brand-text">NBO DRIP<small>NAIROBI · 254</small></span>
+          <span class="brand-text">nbodappers<small>NAIROBI · 254</small></span>
         </a>
         <p>Fitted caps, heavyweight tees and clean kicks. Built for the city. Small drops, no restocks.</p>
         <div class="footer-social">
-          <a class="social ig" href="https://instagram.com/nbodrip" target="_blank" rel="noopener" aria-label="NBO DRIP on Instagram">
+          <a class="social ig" href="https://instagram.com/nbodappers" target="_blank" rel="noopener" aria-label="nbodappers on Instagram">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.07 1.2.06 1.8.25 2.2.42.6.22 1 .49 1.4.93.44.44.71.84.93 1.4.17.4.36 1 .42 2.2.07 1.2.07 1.6.07 4.8s0 3.6-.07 4.8c-.06 1.2-.25 1.8-.42 2.2-.22.6-.49 1-.93 1.4-.44.44-.84.71-1.4.93-.4.17-1 .36-2.2.42-1.2.07-1.6.07-4.8.07s-3.6 0-4.8-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.22-1-.49-1.4-.93-.44-.44-.71-.84-.93-1.4-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.8c.06-1.2.25-1.8.42-2.2.22-.6.49-1 .93-1.4.44-.44.84-.71 1.4-.93.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.5 0-4.74.07-1.14.05-1.76.24-2.17.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.35 1.03-.4 2.17C2.4 8.5 2.4 8.85 2.4 12s0 3.5.06 4.74c.05 1.14.24 1.76.4 2.17.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.35 2.17.4 1.24.06 1.59.06 4.74.06s3.5 0 4.74-.06c1.14-.05 1.76-.24 2.17-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.35-1.03.4-2.17.06-1.24.06-1.59.06-4.74s0-3.5-.06-4.74c-.05-1.14-.24-1.76-.4-2.17-.21-.55-.47-.94-.88-1.35-.41-.41-.8-.67-1.35-.88-.41-.16-1.03-.35-2.17-.4C15.5 4 15.15 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.08a3.18 3.18 0 1 0 0-6.36 3.18 3.18 0 0 0 0 6.36zm6.24-8.28a1.14 1.14 0 1 1-2.28 0 1.14 1.14 0 0 1 2.28 0z"/></svg>
           </a>
-          <a class="social wa" href="#" id="footWa" target="_blank" rel="noopener" aria-label="NBO DRIP on WhatsApp">
+          <a class="social wa" href="#" id="footWa" target="_blank" rel="noopener" aria-label="nbodappers on WhatsApp">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
           </a>
-          <a class="social tt" href="https://tiktok.com/@nbodrip" target="_blank" rel="noopener" aria-label="NBO DRIP on TikTok">
+          <a class="social tt" href="https://tiktok.com/@nbodappers" target="_blank" rel="noopener" aria-label="nbodappers on TikTok">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43V8.86a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.29z"/></svg>
           </a>
         </div>
@@ -836,14 +824,14 @@ section{position:relative;z-index:2}
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.44.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
           <span>Chat on WhatsApp</span>
         </a>
-        <div class="meta"><strong>Email</strong>hello@nbodrip.co.ke</div>
+        <div class="meta"><strong>Email</strong>hello@nbodappers.co.ke</div>
         <div class="meta"><strong>Location</strong>Nairobi, Kenya · ships countrywide</div>
       </div>
 
     </div>
 
     <div class="footer-bottom">
-      <p class="copy">© 2025 NBO DRIP. All rights reserved.</p>
+      <p class="copy">© 2025 nbodappers. All rights reserved.</p>
       <div class="footer-legal">
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
@@ -1098,7 +1086,7 @@ section{position:relative;z-index:2}
     observeReveals();
   }
 
-  const STORE_KEY = 'nbodrip_cart_v1';
+  const STORE_KEY = 'nbodappers_cart_v1';
   let cart = {};
 
   function loadCart(){
@@ -1274,7 +1262,7 @@ section{position:relative;z-index:2}
     }, 0);
     const shipping = subtotal >= FREE_SHIP ? 0 : SHIP_FEE;
     const msg =
-      `Hi NBO DRIP! I'd like to place this order:\n\n` +
+      `Hi nbodappers! I'd like to place this order:\n\n` +
       lines.join('\n') +
       `\n\nSubtotal: ${money(subtotal)}` +
       `\nShipping: ${shipping === 0 ? 'Free' : money(shipping)}` +
@@ -1285,7 +1273,6 @@ section{position:relative;z-index:2}
     toast('Opening WhatsApp…');
   });
 
-  /* PRODUCT MODAL + GALLERY */
   const productModal = $('#productModal');
   const modalMedia = $('#modalMedia');
 
@@ -1354,7 +1341,7 @@ section{position:relative;z-index:2}
     modalMedia.innerHTML = buildModalMedia(p);
 
     const cat = CAT_META[p.category] || CAT_META['new-era'];
-    $('#modalCat').textContent = cat.label + ' · NBO DRIP';
+    $('#modalCat').textContent = cat.label + ' · nbodappers';
     $('#modalName').textContent = p.name;
     $('#modalPrice').innerHTML = (p.was ? `<s>${money(p.was)}</s>` : '') + money(p.price);
     $('#modalDesc').textContent = cat.desc;
@@ -1401,7 +1388,7 @@ section{position:relative;z-index:2}
       const size = sel ? sel.value : '';
       const p = productById(Number(waBtn.dataset.wa));
       if(!p) return;
-      const msg = `Hi NBO DRIP! I'd like to inquire about the ${p.name} (${money(p.price)})` +
+      const msg = `Hi nbodappers! I'd like to inquire about the ${p.name} (${money(p.price)})` +
                   (size ? ` in size ${size}` : '') + `. Is it available?`;
       window.open(waLink(msg), '_blank', 'noopener');
       return;
@@ -1452,12 +1439,11 @@ section{position:relative;z-index:2}
     const p = productById(modalProductId);
     if(!p) return;
     const size = $('#modalSize').value;
-    const msg = `Hi NBO DRIP! I'd like to inquire about the ${p.name} (${money(p.price)})` +
+    const msg = `Hi nbodappers! I'd like to inquire about the ${p.name} (${money(p.price)})` +
                 (size ? ` in size ${size}` : '') + `. Is it available?`;
     window.open(waLink(msg), '_blank', 'noopener');
   });
 
-  /* TOASTS */
   const toastBox = $('#toasts');
   function toast(msg){
     const el = document.createElement('div');
@@ -1470,7 +1456,6 @@ section{position:relative;z-index:2}
     }, 2100);
   }
 
-  /* FILTERS + CATEGORY NAV */
   function setFilter(filter){
     currentFilter = filter;
     $$('.chip').forEach(c => {
@@ -1505,7 +1490,6 @@ section{position:relative;z-index:2}
     });
   });
 
-  /* REVEAL OBSERVER */
   let io;
   if('IntersectionObserver' in window){
     io = new IntersectionObserver(entries => {
@@ -1523,7 +1507,6 @@ section{position:relative;z-index:2}
   }
   observeReveals();
 
-  /* INIT */
   (async function init(){
     const loadState = $('#loadState');
     try{
